@@ -1,0 +1,30 @@
+{
+  "name": "study-kakao-weekly-automation",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Public-safe weekly settlement automation core for study group photo verification, spreadsheet rollups, and summary generation.",
+  "scripts": {
+    "demo": "node --experimental-strip-types src/demo.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "type-check": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "kakaotalk",
+    "automation",
+    "study-group",
+    "google-sheets",
+    "typescript"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "devDependencies": {
+    "@tsconfig/node24": "^24.0.4",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.8"
+  }
+}
